@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genetics Practice Quiz</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: white;
+            color: #333;
+        }
+        
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #7f8c8d;
+            font-size: 16px;
+            margin: 5px 0;
+        }
+        
+        .question-block {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background: #f8f9fa;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 16px;
+        }
+        
+        .question-text {
+            font-weight: bold;
+            margin: 10px 0 15px 0;
+            font-size: 15px;
+            color: #2c3e50;
+        }
+        
+        .options {
+            margin-left: 20px;
+        }
+        
+        .option {
+            margin: 8px 0;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .option input {
+            margin-right: 8px;
+        }
+        
+        .topic-header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            margin: 30px 0 20px 0;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .instructions {
+            background: #ecf0f1;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .answer-key {
+            margin-top: 40px;
+            padding: 20px;
+            background: #f1f2f6;
+            border-radius: 5px;
+        }
+        
+        .answer-key h3 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .answer-line {
+            display: inline-block;
+            margin: 5px 15px 5px 0;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body { font-size: 12px; }
+            .quiz-container { box-shadow: none; }
+            .question-block { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="header">
+            <h1>Genetics Practice Quiz</h1>
+            <p>Multiple Choice Questions (QCM)</p>
+            <p>Topics: Reproductive Cell Biology, DNA Structure, Gene Expression, Cancer Genetics, Genetic Technology</p>
+            <p>Total Questions: 40</p>
+        </div>
+        
+        <div class="instructions">
+            <strong>Instructions:</strong> Choose the best answer for each question. Mark your answers clearly. Each question has only one correct answer.
+        </div>
+
+        <div class="topic-header">TOPIC 1: REPRODUCTIVE CELL BIOLOGY</div>
+        
+        <div class="question-block">
+            <div class="question-number">Question 1</div>
+            <div class="question-text">What is the main difference between spermatogenesis and oogenesis in terms of timing?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q1"> A) Both start at puberty</div>
+                <div class="option"><input type="radio" name="q1"> B) Spermatogenesis starts at puberty, oogenesis starts before birth</div>
+                <div class="option"><input type="radio" name="q1"> C) Both start before birth</div>
+                <div class="option"><input type="radio" name="q1"> D) Oogenesis starts at puberty, spermatogenesis starts before birth</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 2</div>
+            <div class="question-text">During oogenesis, at which stage does the primary oocyte pause until ovulation?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q2"> A) Metaphase I</div>
+                <div class="option"><input type="radio" name="q2"> B) Prophase I</div>
+                <div class="option"><input type="radio" name="q2"> C) Metaphase II</div>
+                <div class="option"><input type="radio" name="q2"> D) Prophase II</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 3</div>
+            <div class="question-text">What is the main purpose of X-chromosome inactivation?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q3"> A) To prevent females from having any X-linked traits</div>
+                <div class="option"><input type="radio" name="q3"> B) To equalize gene expression between males and females</div>
+                <div class="option"><input type="radio" name="q3"> C) To reduce the number of chromosomes in female cells</div>
+                <div class="option"><input type="radio" name="q3"> D) To make females more similar to males genetically</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 4</div>
+            <div class="question-text">A Barr body is:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q4"> A) An active X chromosome in male cells</div>
+                <div class="option"><input type="radio" name="q4"> B) An inactive X chromosome visible in female cells</div>
+                <div class="option"><input type="radio" name="q4"> C) A Y chromosome in female cells</div>
+                <div class="option"><input type="radio" name="q4"> D) A damaged chromosome that needs repair</div>
+            </div>
+        </div>
+
+        <div class="topic-header">TOPIC 2: DNA STRUCTURE AND CHROMOSOMAL ORGANIZATION</div>
+
+        <div class="question-block">
+            <div class="question-number">Question 5</div>
+            <div class="question-text">In Griffith's experiment, what was the "transforming principle"?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q5"> A) Protein from the S strain bacteria</div>
+                <div class="option"><input type="radio" name="q5"> B) RNA from the S strain bacteria</div>
+                <div class="option"><input type="radio" name="q5"> C) DNA from the S strain bacteria</div>
+                <div class="option"><input type="radio" name="q5"> D) Lipids from the S strain bacteria</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 6</div>
+            <div class="question-text">Chargaff's rules state that:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q6"> A) A = G and T = C</div>
+                <div class="option"><input type="radio" name="q6"> B) A = T and G = C</div>
+                <div class="option"><input type="radio" name="q6"> C) A = C and T = G</div>
+                <div class="option"><input type="radio" name="q6"> D) All bases are present in equal amounts</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 7</div>
+            <div class="question-text">The enzyme responsible for unwinding DNA during replication is:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q7"> A) DNA polymerase</div>
+                <div class="option"><input type="radio" name="q7"> B) Ligase</div>
+                <div class="option"><input type="radio" name="q7"> C) Helicase</div>
+                <div class="option"><input type="radio" name="q7"> D) Primase</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 8</div>
+            <div class="question-text">Okazaki fragments are formed on:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q8"> A) The leading strand</div>
+                <div class="option"><input type="radio" name="q8"> B) The lagging strand</div>
+                <div class="option"><input type="radio" name="q8"> C) Both strands equally</div>
+                <div class="option"><input type="radio" name="q8"> D) Neither strand</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 9</div>
+            <div class="question-text">Which structure protects chromosome ends during replication?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q9"> A) Centromere</div>
+                <div class="option"><input type="radio" name="q9"> B) Chromatid</div>
+                <div class="option"><input type="radio" name="q9"> C) Telomere</div>
+                <div class="option"><input type="radio" name="q9"> D) Histone</div>
+            </div>
+        </div>
+
+        <div class="topic-header">TOPIC 3: GENE EXPRESSION</div>
+
+        <div class="question-block">
+            <div class="question-number">Question 10</div>
+            <div class="question-text">During transcription, which base in RNA pairs with adenine in DNA?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q10"> A) Thymine</div>
+                <div class="option"><input type="radio" name="q10"> B) Cytosine</div>
+                <div class="option"><input type="radio" name="q10"> C) Guanine</div>
+                <div class="option"><input type="radio" name="q10"> D) Uracil</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 11</div>
+            <div class="question-text">Which of the following is NOT a post-transcriptional modification?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q11"> A) Splicing</div>
+                <div class="option"><input type="radio" name="q11"> B) 5' cap addition</div>
+                <div class="option"><input type="radio" name="q11"> C) Poly-A tail addition</div>
+                <div class="option"><input type="radio" name="q11"> D) DNA replication</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 12</div>
+            <div class="question-text">The start codon for translation is:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q12"> A) UAA</div>
+                <div class="option"><input type="radio" name="q12"> B) UAG</div>
+                <div class="option"><input type="radio" name="q12"> C) UGA</div>
+                <div class="option"><input type="radio" name="q12"> D) AUG</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 13</div>
+            <div class="question-text">Which level of protein structure is determined directly by the DNA sequence?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q13"> A) Primary structure</div>
+                <div class="option"><input type="radio" name="q13"> B) Secondary structure</div>
+                <div class="option"><input type="radio" name="q13"> C) Tertiary structure</div>
+                <div class="option"><input type="radio" name="q13"> D) Quaternary structure</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 14</div>
+            <div class="question-text">A missense mutation results in:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q14"> A) No change to the protein</div>
+                <div class="option"><input type="radio" name="q14"> B) A different amino acid in the protein</div>
+                <div class="option"><input type="radio" name="q14"> C) A premature stop codon</div>
+                <div class="option"><input type="radio" name="q14"> D) A shift in the reading frame</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 15</div>
+            <div class="question-text">Which type of mutation is most likely to severely disrupt protein function?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q15"> A) Silent mutation</div>
+                <div class="option"><input type="radio" name="q15"> B) Missense mutation</div>
+                <div class="option"><input type="radio" name="q15"> C) Nonsense mutation</div>
+                <div class="option"><input type="radio" name="q15"> D) Frameshift mutation</div>
+            </div>
+        </div>
+
+        <div class="topic-header">TOPIC 4: CANCER GENETICS</div>
+
+        <div class="question-block">
+            <div class="question-number">Question 16</div>
+            <div class="question-text">The two main characteristics of cancer cells are:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q16"> A) Fast growth and large size</div>
+                <div class="option"><input type="radio" name="q16"> B) Uncontrolled division and metastasis</div>
+                <div class="option"><input type="radio" name="q16"> C) High metabolism and resistance to drugs</div>
+                <div class="option"><input type="radio" name="q16"> D) Unusual shape and bright color</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 17</div>
+            <div class="question-text">Familial cancers differ from sporadic cancers because they:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q17"> A) Are caused by environmental factors</div>
+                <div class="option"><input type="radio" name="q17"> B) Occur only in elderly patients</div>
+                <div class="option"><input type="radio" name="q17"> C) Are caused by inherited mutations</div>
+                <div class="option"><input type="radio" name="q17"> D) Are less aggressive than sporadic cancers</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 18</div>
+            <div class="question-text">The G1 checkpoint checks for all of the following EXCEPT:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q18"> A) Cell size</div>
+                <div class="option"><input type="radio" name="q18"> B) DNA damage</div>
+                <div class="option"><input type="radio" name="q18"> C) Growth signals</div>
+                <div class="option"><input type="radio" name="q18"> D) Proper chromosome alignment</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 19</div>
+            <div class="question-text">Tumor suppressor genes normally function as:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q19"> A) The "gas pedal" of cell division</div>
+                <div class="option"><input type="radio" name="q19"> B) The "brakes" of cell division</div>
+                <div class="option"><input type="radio" name="q19"> C) DNA repair mechanisms</div>
+                <div class="option"><input type="radio" name="q19"> D) Growth factor receptors</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 20</div>
+            <div class="question-text">How many copies of a tumor suppressor gene typically need to be mutated to cause cancer?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q20"> A) One (dominant)</div>
+                <div class="option"><input type="radio" name="q20"> B) Two (recessive)</div>
+                <div class="option"><input type="radio" name="q20"> C) Three or more</div>
+                <div class="option"><input type="radio" name="q20"> D) It varies by gene</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 21</div>
+            <div class="question-text">Proto-oncogenes differ from tumor suppressor genes because:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q21"> A) Only one copy needs to be mutated to cause cancer</div>
+                <div class="option"><input type="radio" name="q21"> B) They are found only in cancer cells</div>
+                <div class="option"><input type="radio" name="q21"> C) They cannot be inherited</div>
+                <div class="option"><input type="radio" name="q21"> D) They are always harmful to cells</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 22</div>
+            <div class="question-text">The Philadelphia chromosome is an example of:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q22"> A) Gene amplification</div>
+                <div class="option"><input type="radio" name="q22"> B) Chromosomal translocation</div>
+                <div class="option"><input type="radio" name="q22"> C) Point mutation</div>
+                <div class="option"><input type="radio" name="q22"> D) Chromosomal deletion</div>
+            </div>
+        </div>
+
+        <div class="topic-header">TOPIC 5: GENETIC TECHNOLOGY</div>
+
+        <div class="question-block">
+            <div class="question-number">Question 23</div>
+            <div class="question-text">Which cloning technique was used to create Dolly the sheep?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q23"> A) Embryo splitting</div>
+                <div class="option"><input type="radio" name="q23"> B) Nuclear transfer</div>
+                <div class="option"><input type="radio" name="q23"> C) Somatic cell nuclear transfer (SCNT)</div>
+                <div class="option"><input type="radio" name="q23"> D) In vitro fertilization</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 24</div>
+            <div class="question-text">Restriction enzymes originally evolved in bacteria to:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q24"> A) Help with DNA replication</div>
+                <div class="option"><input type="radio" name="q24"> B) Defend against viruses</div>
+                <div class="option"><input type="radio" name="q24"> C) Repair damaged DNA</div>
+                <div class="option"><input type="radio" name="q24"> D) Assist in transcription</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 25</div>
+            <div class="question-text">Sticky ends are preferred over blunt ends in cloning because they:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q25"> A) Are more stable</div>
+                <div class="option"><input type="radio" name="q25"> B) Are easier to ligate with complementary sequences</div>
+                <div class="option"><input type="radio" name="q25"> C) Cannot be degraded by nucleases</div>
+                <div class="option"><input type="radio" name="q25"> D) Are created by all restriction enzymes</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 26</div>
+            <div class="question-text">During PCR, what happens at 95°C?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q26"> A) Primers bind to DNA</div>
+                <div class="option"><input type="radio" name="q26"> B) DNA strands separate</div>
+                <div class="option"><input type="radio" name="q26"> C) New DNA is synthesized</div>
+                <div class="option"><input type="radio" name="q26"> D) Enzymes are activated</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 27</div>
+            <div class="question-text">Why does target DNA increase exponentially in PCR while non-target DNA increases linearly?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q27"> A) Target DNA is more stable than non-target DNA</div>
+                <div class="option"><input type="radio" name="q27"> B) Only target DNA can be amplified by Taq polymerase</div>
+                <div class="option"><input type="radio" name="q27"> C) Target DNA doubles each cycle, non-target DNA from primer dimers increases linearly</div>
+                <div class="option"><input type="radio" name="q27"> D) Non-target DNA is degraded during PCR</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 28</div>
+            <div class="question-text">Exon skipping therapy works by:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q28"> A) Removing faulty exons from DNA</div>
+                <div class="option"><input type="radio" name="q28"> B) Using antisense oligonucleotides to hide faulty exons during splicing</div>
+                <div class="option"><input type="radio" name="q28"> C) Replacing faulty exons with normal ones</div>
+                <div class="option"><input type="radio" name="q28"> D) Preventing transcription of faulty genes</div>
+            </div>
+        </div>
+
+        <div class="topic-header">ADDITIONAL COMPREHENSIVE QUESTIONS</div>
+
+        <div class="question-block">
+            <div class="question-number">Question 29</div>
+            <div class="question-text">Which of the following correctly describes the outcome of oogenesis?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q29"> A) 4 functional eggs of equal size</div>
+                <div class="option"><input type="radio" name="q29"> B) 1 large egg and 2-3 small polar bodies</div>
+                <div class="option"><input type="radio" name="q29"> C) 2 functional eggs and 2 polar bodies</div>
+                <div class="option"><input type="radio" name="q29"> D) 4 eggs of different sizes</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 30</div>
+            <div class="question-text">The XIST gene is responsible for:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q30"> A) X-chromosome activation</div>
+                <div class="option"><input type="radio" name="q30"> B) X-chromosome inactivation</div>
+                <div class="option"><input type="radio" name="q30"> C) Y-chromosome development</div>
+                <div class="option"><input type="radio" name="q30"> D) Sex determination</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 31</div>
+            <div class="question-text">Rosalind Franklin's Photo 51 showed that DNA:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q31"> A) Contains equal amounts of A and T</div>
+                <div class="option"><input type="radio" name="q31"> B) Has a helical structure with bases in the center</div>
+                <div class="option"><input type="radio" name="q31"> C) Is the genetic material, not protein</div>
+                <div class="option"><input type="radio" name="q31"> D) Can transform bacteria</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 32</div>
+            <div class="question-text">In the Hershey-Chase experiment, what went inside the bacterial cells?</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q32"> A) Radioactive protein</div>
+                <div class="option"><input type="radio" name="q32"> B) Radioactive DNA</div>
+                <div class="option"><input type="radio" name="q32"> C) Both protein and DNA</div>
+                <div class="option"><input type="radio" name="q32"> D) Neither protein nor DNA</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 33</div>
+            <div class="question-text">During mRNA processing, introns are:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q33"> A) Translated into proteins</div>
+                <div class="option"><input type="radio" name="q33"> B) Removed during splicing</div>
+                <div class="option"><input type="radio" name="q33"> C) Added to the 5' end</div>
+                <div class="option"><input type="radio" name="q33"> D) Converted to exons</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 34</div>
+            <div class="question-text">The poly-A tail is added to:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q34"> A) The 5' end of mRNA</div>
+                <div class="option"><input type="radio" name="q34"> B) The 3' end of mRNA</div>
+                <div class="option"><input type="radio" name="q34"> C) Both ends of mRNA</div>
+                <div class="option"><input type="radio" name="q34"> D) The middle of mRNA</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 35</div>
+            <div class="question-text">Beta-pleated sheets are an example of:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q35"> A) Primary protein structure</div>
+                <div class="option"><input type="radio" name="q35"> B) Secondary protein structure</div>
+                <div class="option"><input type="radio" name="q35"> C) Tertiary protein structure</div>
+                <div class="option"><input type="radio" name="q35"> D) Quaternary protein structure</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 36</div>
+            <div class="question-text">The M checkpoint during mitosis checks for:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q36"> A) DNA damage</div>
+                <div class="option"><input type="radio" name="q36"> B) Cell size</div>
+                <div class="option"><input type="radio" name="q36"> C) Proper chromosome alignment</div>
+                <div class="option"><input type="radio" name="q36"> D) Complete DNA replication</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 37</div>
+            <div class="question-text">BRCA1 mutations increase cancer risk because:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q37"> A) They cause excessive cell division</div>
+                <div class="option"><input type="radio" name="q37"> B) They prevent DNA repair</div>
+                <div class="option"><input type="radio" name="q37"> C) They activate oncogenes</div>
+                <div class="option"><input type="radio" name="q37"> D) They cause chromosomal translocations</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 38</div>
+            <div class="question-text">In SCNT (Somatic Cell Nuclear Transfer), the nucleus comes from:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q38"> A) A sperm cell</div>
+                <div class="option"><input type="radio" name="q38"> B) An egg cell</div>
+                <div class="option"><input type="radio" name="q38"> C) A body (somatic) cell</div>
+                <div class="option"><input type="radio" name="q38"> D) An embryonic cell</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 39</div>
+            <div class="question-text">DNA ligase is used in cloning to:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q39"> A) Cut DNA at specific sequences</div>
+                <div class="option"><input type="radio" name="q39"> B) Separate DNA strands</div>
+                <div class="option"><input type="radio" name="q39"> C) Join DNA fragments together</div>
+                <div class="option"><input type="radio" name="q39"> D) Amplify DNA sequences</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-number">Question 40</div>
+            <div class="question-text">Duchenne Muscular Dystrophy (DMD) can be treated with exon skipping to:</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q40"> A) Completely cure the disease</div>
+                <div class="option"><input type="radio" name="q40"> B) Produce a shorter but partially functional dystrophin protein</div>
+                <div class="option"><input type="radio" name="q40"> C) Replace the faulty gene with a normal one</div>
+                <div class="option"><input type="radio" name="q40"> D) Prevent the disease from occurring</div>
+            </div>
+        </div>
+
+        <div class="answer-key">
+            <h3>Answer Key</h3>
+            <div class="answer-line">1. B</div>
+            <div class="answer-line">2. B</div>
+            <div class="answer-line">3. B</div>
+            <div class="answer-line">4. B</div>
+            <div class="answer-line">5. C</div>
+            <div class="answer-line">6. B</div>
+            <div class="answer-line">7. C</div>
+            <div class="answer-line">8. B</div>
+            <div class="answer-line">9. C</div>
+            <div class="answer-line">10. D</div>
+            <div class="answer-line">11. D</div>
+            <div class="answer-line">12. D</div>
+            <div class="answer-line">13. A</div>
+            <div class="answer-line">14. B</div>
+            <div class="answer-line">15. D</div>
+            <div class="answer-line">16. B</div>
+            <div class="answer-line">17. C</div>
+            <div class="answer-line">18. D</div>
+            <div class="answer-line">19. B</div>
+            <div class="answer-line">20. B</div>
+            <div class="answer-line">21. A</div>
+            <div class="answer-line">22. B</div>
+            <div class="answer-line">23. C</div>
+            <div class="answer-line">24. B</div>
+            <div class="answer-line">25. B</div>
+            <div class="answer-line">26. B</div>
+            <div class="answer-line">27. C</div>
+            <div class="answer-line">28. B</div>
+            <div class="answer-line">29. B</div>
+            <div class="answer-line">30. B</div>
+            <div class="answer-line">31. B</div>
+            <div class="answer-line">32. B</div>
+            <div class="answer-line">33. B</div>
+            <div class="answer-line">34. B</div>
+            <div class="answer-line">35. B</div>
+            <div class="answer-line">36. C</div>
+            <div class="answer-line">37. B</div>
+            <div class="answer-line">38. C</div>
+            <div class="answer-line">39. C</div>
+            <div class="answer-line">40. B</div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: #e8f4f8; border-radius: 5px;">
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">Scoring Guide:</h3>
+            <p><strong>Excellent:</strong> 36-40 correct (90-100%)</p>
+            <p><strong>Good:</strong> 32-35 correct (80-89%)</p>
+            <p><strong>Satisfactory:</strong> 28-31 correct (70-79%)</p>
+            <p><strong>Needs Review:</strong> Below 28 correct (Below 70%)</p>
+        </div>
+
+        <div style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-left: 4px solid #28a745;">
+            <p><strong>Study Tips:</strong></p>
+            <ul>
+                <li>Focus on understanding processes rather than just memorizing facts</li>
+                <li>Draw diagrams for complex processes like oogenesis and DNA replication</li>
+                <li>Create concept maps linking related topics (e.g., mutations → cancer)</li>
+                <li>Practice identifying the differences between similar concepts</li>
+                <li>Review any questions you got wrong and understand why the correct answer is right</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Add print functionality
+        function printQuiz() {
+            window.print();
+        }
+        
+        // Add button for printing
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('.header');
+            const printButton = document.createElement('button');
+            printButton.textContent = 'Print Quiz';
+            printButton.onclick = printQuiz;
+            printButton.style.cssText = 'margin: 10px; padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer;';
+            header.appendChild(printButton);
+        });
+    </script>
+</body>
+</html>
